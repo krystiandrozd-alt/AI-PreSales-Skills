@@ -5,6 +5,16 @@ Format: [Keep a Changelog](https://keepachangelog.com) | Versioning: [Semantic V
 
 ---
 
+## [2.5.2] — 2026-12-30 (Enxoo fork)
+
+### Added
+- Enxoo brand from the Enxoo Design System v2: `skills/brand/brands/enxoo/` (brand.json, logo SVGs and PNGs), deck settings and tone-of-voice files for pptx-generator and docx-generator.
+
+### Known gap
+- Word and PowerPoint generators still hard-code bold headings and upper-case table headers, which the Enxoo design system does not allow.
+
+---
+
 ## [2.5.1] — 2026-12-29 (Enxoo fork)
 
 ### Added

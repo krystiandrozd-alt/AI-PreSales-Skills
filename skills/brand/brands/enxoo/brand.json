@@ -1,0 +1,138 @@
+{
+  "name": "enxoo",
+  "display_name": "Enxoo",
+  "website": "[website]",
+  "source": "Enxoo Design System v2 (claude.ai artifact EWDPh7PMa7QX2pmhdaCjZi, snapshot 15 October 2026): slide colour table, tokens.json light mode, Logos/README.md, voice.md. Values outside those files are marked in _notes.",
+  "colors": {
+    "primary": "000080",
+    "accent": "0000FF",
+    "logo_gradient_start": "FFFFFF",
+    "logo_gradient_end": "E4E4FF",
+    "text": "000080",
+    "text_secondary": "5E5EC9",
+    "text_muted": "5E5EC9",
+    "background": "FFFFFF",
+    "background_subtle": "F5F5FF",
+    "background_surface": "EBEBFF",
+    "border": "8989BD",
+    "muted": "5E5EC9"
+  },
+  "semantic": {
+    "primary_text": "000080",
+    "accent": "0000FF",
+    "accent_secondary": "0000C0",
+    "accent_dark": "001475",
+    "highlight": "00D4FF",
+    "hero_bg": "0A0A20",
+    "link": "0000FF",
+    "table_header_bg": "F5F5FF",
+    "table_header_text": "000080",
+    "callout_bg": "F5F5FF",
+    "callout_text": "000080",
+    "callout_border": "0000FF",
+    "good": "00774F",
+    "problem": "D20000"
+  },
+  "fonts": {
+    "heading": "Gabarito",
+    "body": "Inter Tight",
+    "fallback": "Arial",
+    "mono": "Courier New",
+    "note": "Gabarito (headings, figures), Inter Tight (everything else), Instrument Serif Italic for the accent phrase only. All are Google Fonts; install them for Word and PowerPoint, otherwise Arial is used.",
+    "weights": {
+      "regular": 400,
+      "semibold": 400,
+      "bold": 400
+    },
+    "weight_usage": {
+      "regular": "Everything. Enxoo uses one weight, 400: no bold anywhere.",
+      "semibold": "Not used; mapped to 400.",
+      "bold": "Not used; mapped to 400."
+    },
+    "accent": "Instrument Serif"
+  },
+  "font_sizes": {
+    "display_pt": 60,
+    "heading1_pt": 40,
+    "heading2_pt": 28,
+    "heading3_pt": 20,
+    "heading4_pt": 16,
+    "body_pt": 11,
+    "caption_pt": 9,
+    "footer_pt": 9,
+    "eyebrow_pt": 10
+  },
+  "typography": {
+    "h1_weight": 400,
+    "h2_weight": 400,
+    "h3_weight": 400,
+    "h4_weight": 400,
+    "body_weight": 400,
+    "label_weight": 400,
+    "eyebrow_transform": "none",
+    "eyebrow_letter_spacing": "0",
+    "body_line_height": 1.5,
+    "heading_line_height": 1.15
+  },
+  "design_tokens": {
+    "radius_card": 16,
+    "radius_inner": 12,
+    "radius_small": 6,
+    "shadow_card": "none",
+    "gradient_logo_only": true
+  },
+  "assets": {
+    "logo_dark": "${CLAUDE_PLUGIN_ROOT}/skills/brand/brands/enxoo/assets/enxoo-horizontal-color.svg",
+    "logo_white": "${CLAUDE_PLUGIN_ROOT}/skills/brand/brands/enxoo/assets/enxoo-horizontal-mono-light.svg",
+    "logo_dark_png": "${CLAUDE_PLUGIN_ROOT}/skills/brand/brands/enxoo/assets/enxoo-horizontal-color.png",
+    "logo_white_png": "${CLAUDE_PLUGIN_ROOT}/skills/brand/brands/enxoo/assets/enxoo-horizontal-mono-light.png",
+    "logo_wordmark_png": "${CLAUDE_PLUGIN_ROOT}/skills/brand/brands/enxoo/assets/enxoo-horizontal-color.png",
+    "logo_colour": "${CLAUDE_PLUGIN_ROOT}/skills/brand/brands/enxoo/assets/enxoo-mark-color.svg",
+    "logo_colour_png": "${CLAUDE_PLUGIN_ROOT}/skills/brand/brands/enxoo/assets/enxoo-mark-color.png",
+    "logo_mono_dark": "${CLAUDE_PLUGIN_ROOT}/skills/brand/brands/enxoo/assets/enxoo-horizontal-mono-dark.svg",
+    "logo_stacked": "${CLAUDE_PLUGIN_ROOT}/skills/brand/brands/enxoo/assets/enxoo-stacked-color.svg",
+    "note": "Files copied unchanged from the design system; PNGs rendered from them at 512 px height. Light backgrounds: enxoo-horizontal-color. Every dark background: enxoo-horizontal-mono-light. Never redraw or recolour (assets/README.md)."
+  },
+  "formats": {
+    "pptx": {
+      "background": "FFFFFF",
+      "title_slide_bg": "0A0A20",
+      "section_slide_bg": "0A0A20",
+      "footer_text": "Enxoo",
+      "slide_width_inches": 13.333,
+      "slide_height_inches": 7.5
+    },
+    "docx": {
+      "mode": "scratch",
+      "page_width_cm": 21.0,
+      "page_height_cm": 29.7,
+      "margin_top_cm": 2.54,
+      "margin_bottom_cm": 2.54,
+      "margin_left_cm": 2.2,
+      "margin_right_cm": 2.2,
+      "heading1_pt": 20,
+      "heading2_pt": 16,
+      "heading3_pt": 13,
+      "footer_text": "Enxoo",
+      "note": "No Word template ships with this brand — documents are built in scratch mode from these values plus the logo in the header. To use your own company letterhead instead, add a \"template\" key with the path to your .docx and the docx-generator will open it as the base."
+    },
+    "html": {
+      "font_stack": "'Inter Tight', Arial, sans-serif",
+      "heading_font_stack": "'Gabarito', Arial, sans-serif"
+    },
+    "excalidraw": {
+      "stroke_color": "000080",
+      "background_color": "F5F5FF",
+      "text_color": "000080",
+      "font_family": 2,
+      "roughness": 0,
+      "stroke_width": 2
+    }
+  },
+  "_notes": [
+    "Not in the design system, chosen to fit it: logo_gradient_* (unused by any generator), accent_secondary 0000C0 (2nd step of the slide bar ladder, so secondary accents stay readable on white), table header in the card colour as on the Table slide.",
+    "title_slide_bg is dark (0A0A20) to match the 'Title, dark' template; PowerPoint cannot draw the light gradient.",
+    "website is a placeholder; fill it from an approved source.",
+    "Known gap: docx-generator, pptx-generator cookbooks and osd-architect still hard-code bold headings and upper-case table headers, which the design system forbids. These weight values are ignored until the generators read them."
+  ]
+}

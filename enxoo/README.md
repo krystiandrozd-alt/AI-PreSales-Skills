@@ -20,8 +20,8 @@ enxoo/
 │   ├── deal-folder/
 │   │   └── README.md                  ← index placed in every new deal folder
 │   └── brand/
-│       ├── README.md                  ← how to activate the Enxoo brand
-│       └── brand.template.json        ← brand file with every value still to fill
+│       ├── README.md                  ← where the Enxoo brand lives, source, known gap
+│       └── brand.template.json        ← original empty template, kept for reference
 └── config/
     ├── discovery-transformer.example.json   ← where the deals library lives
     ├── claude-code-settings.example.json    ← install for one person or one project
@@ -43,13 +43,13 @@ Related files outside this folder:
 | Repository structure, install steps, configuration examples | Done |
 | Deal folder layout and setup script | Done |
 | `about-us.md` | Company line filled. Products, differentiators and competitors are marked `TODO`. |
-| Enxoo brand | Template only. Colours, fonts and logos are marked `TODO` and the brand is not active. |
+| Enxoo brand | Active in `skills/brand/brands/enxoo/`, from the Enxoo Design System v2. Website is a placeholder; generators still force bold and capitals (see `templates/brand/README.md`). |
 
 Nothing marked `TODO` was guessed. Fill it from an approved Enxoo source.
 
 ## Rules for this layer
 
 - Never commit customer data, deal notes or security answers. Deal folders live outside the repository.
-- Keep Enxoo-specific text in `enxoo/` (and, once approved, `skills/brand/brands/enxoo/`).
+- Keep Enxoo-specific text in `enxoo/` and the Enxoo brand folders (`skills/brand/brands/enxoo/`, `skills/pptx-generator/brands/enxoo/`, `skills/docx-generator/brands/enxoo/`).
 - After any change run `python3 scripts/desc_budget.py` and `python3 enxoo/setup_local.py --self-test`.
 - Raise `version` in `.claude-plugin/plugin.json` with every release; updates only apply when it increases.

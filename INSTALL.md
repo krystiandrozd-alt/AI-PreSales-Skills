@@ -120,8 +120,9 @@ Guided setup of the daily and weekly loop in a folder of your choice.
 
 ## Optional — Enxoo brand
 
-Word and PowerPoint output uses the example brand until the Enxoo brand is activated.
-Steps: `enxoo/templates/brand/README.md`.
+The Enxoo brand is installed (colours, fonts, logos and tone of voice from the Enxoo Design System v2).
+Say "use the enxoo brand" when you ask for a deck or a Word document. Install the fonts Gabarito,
+Inter Tight and Instrument Serif first; otherwise Arial is used. Details and the known gap: `enxoo/templates/brand/README.md`.
 
 ## Optional — install without typing commands
 

@@ -14,8 +14,8 @@ This repository is a fork of `hangljoe/AI-PreSales-Skills`. The owner of the for
 Enxoo layer on purpose. These points override the rules further down where they differ:
 
 - Marketplace name is `enxoo-presales` (not `presales-handbook`). Install commands are in `INSTALL.md`.
-- Company-specific material is allowed **only** in `enxoo/` and, once approved, in
-  `skills/brand/brands/enxoo/`. Skills, commands and `references/` stay vendor-neutral.
+- Company-specific material is allowed **only** in `enxoo/` and the Enxoo brand folders
+  (`skills/brand/brands/enxoo/`, `skills/pptx-generator/brands/enxoo/`, `skills/docx-generator/brands/enxoo/`). Skills, commands and `references/` stay vendor-neutral.
 - `enxoo/setup_local.py` is a second permitted script: stdlib-only, ships a `--self-test`,
   and never writes inside the repository.
 - Never fill a `TODO` in `enxoo/` with a guess; values come from an approved Enxoo source.
