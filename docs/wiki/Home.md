@@ -9,7 +9,7 @@ It's built for two audiences. Most of the kit is for the Solution Consultant (SC
 Inside Claude Code, run:
 
 ```
-/plugin marketplace add hangljoe/AI-PreSales-Skills
+/plugin marketplace add krystiandrozd-alt/AI-PreSales-Skills
 /plugin install presales@presales-handbook
 ```
 

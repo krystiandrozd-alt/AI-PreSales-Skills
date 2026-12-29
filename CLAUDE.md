@@ -28,7 +28,7 @@ This is **AI PreSales Skills by The PreSales Handbook**. It ships as a single Cl
 The repo root **is** the plugin root. Users install from GitHub:
 
 ```
-/plugin marketplace add hangljoe/AI-PreSales-Skills
+/plugin marketplace add krystiandrozd-alt/AI-PreSales-Skills
 /plugin install presales@presales-handbook
 ```
 
