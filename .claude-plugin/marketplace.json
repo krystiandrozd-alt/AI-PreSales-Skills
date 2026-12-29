@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
-  "name": "presales-handbook",
-  "description": "AI PreSales Skills by The PreSales Handbook — skills and commands for PreSales professionals",
+  "name": "enxoo-presales",
+  "description": "Enxoo fork of AI PreSales Skills by The PreSales Handbook — skills and commands for PreSales professionals",
   "owner": {
     "name": "Dr. Johannes Hangl — The PreSales Handbook",
     "url": "https://www.presales-handbook.com"

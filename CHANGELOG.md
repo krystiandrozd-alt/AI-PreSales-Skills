@@ -5,6 +5,18 @@ Format: [Keep a Changelog](https://keepachangelog.com) | Versioning: [Semantic V
 
 ---
 
+## [2.5.1] — 2026-12-29 (Enxoo fork)
+
+### Added
+- `INSTALL.md`: installation and configuration steps for this fork.
+- `enxoo/`: fork layer with the About us block, deal project instructions, deal-folder index, an Enxoo brand template (not active; values still to fill) and settings examples.
+- `enxoo/setup_local.py`: checks local tools, stores the deals library path, creates a deal folder. Stdlib only, with `--self-test`; run in CI.
+
+### Changed
+- Marketplace renamed to `enxoo-presales`; `plugin.json` repository points at the fork. Plugin id stays `presales`, so commands are unchanged.
+
+---
+
 ## [2.5.0] — 2026-09-28
 
 ### Added

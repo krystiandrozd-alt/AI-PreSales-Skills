@@ -1,0 +1,11 @@
+{
+  "extraKnownMarketplaces": {
+    "enxoo-presales": {
+      "source": { "source": "github", "repo": "krystiandrozd-alt/AI-PreSales-Skills" },
+      "autoUpdate": true
+    }
+  },
+  "enabledPlugins": {
+    "presales@enxoo-presales": true
+  }
+}

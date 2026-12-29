@@ -26,3 +26,6 @@ jobs:
 
       - name: Audit skill frontmatter
         run: python3 scripts/desc_budget.py
+
+      - name: Self-test the setup helper
+        run: python3 enxoo/setup_local.py --self-test

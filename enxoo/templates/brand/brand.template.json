@@ -1,0 +1,126 @@
+{
+  "name": "enxoo",
+  "display_name": "Enxoo",
+  "website": "TODO",
+  "source": "TEMPLATE - not an approved Enxoo brand. Every value marked TODO must come from the official Enxoo brand guide before this file is copied to skills/brand/brands/enxoo/.",
+  "colors": {
+    "primary": "TODO",
+    "accent": "TODO",
+    "logo_gradient_start": "TODO",
+    "logo_gradient_end": "TODO",
+    "text": "TODO",
+    "text_secondary": "TODO",
+    "text_muted": "TODO",
+    "background": "TODO",
+    "background_subtle": "TODO",
+    "background_surface": "TODO",
+    "border": "TODO",
+    "muted": "TODO"
+  },
+  "semantic": {
+    "primary_text": "TODO",
+    "accent": "TODO",
+    "accent_dark": "TODO",
+    "highlight": "TODO",
+    "hero_bg": "TODO",
+    "link": "TODO",
+    "table_header_bg": "TODO",
+    "table_header_text": "TODO",
+    "callout_bg": "TODO",
+    "callout_text": "TODO",
+    "callout_border": "TODO"
+  },
+  "fonts": {
+    "heading": "TODO",
+    "body": "TODO",
+    "fallback": "Arial",
+    "mono": "Courier New",
+    "note": "Fill heading and body from the Enxoo brand guide. Arial is used when a font is not installed.",
+    "weights": {
+      "regular": 400,
+      "semibold": 600,
+      "bold": 700
+    },
+    "weight_usage": {
+      "regular": "Body text.",
+      "semibold": "Subheads, labels, statistics.",
+      "bold": "Headlines and key numbers."
+    }
+  },
+  "font_sizes": {
+    "display_pt": 60,
+    "heading1_pt": 40,
+    "heading2_pt": 28,
+    "heading3_pt": 20,
+    "heading4_pt": 16,
+    "body_pt": 11,
+    "caption_pt": 9,
+    "footer_pt": 9,
+    "eyebrow_pt": 10
+  },
+  "typography": {
+    "h1_weight": 700,
+    "h2_weight": 700,
+    "h3_weight": 600,
+    "h4_weight": 600,
+    "body_weight": 400,
+    "label_weight": 600,
+    "eyebrow_transform": "uppercase",
+    "eyebrow_letter_spacing": "0.1em",
+    "body_line_height": 1.5,
+    "heading_line_height": 1.15
+  },
+  "design_tokens": {
+    "radius_card": 10,
+    "radius_inner": 6,
+    "radius_small": 4,
+    "shadow_card": "TODO",
+    "gradient_logo_only": true
+  },
+  "assets": {
+    "logo_dark": "${CLAUDE_PLUGIN_ROOT}/skills/brand/brands/enxoo/assets/logo-dark.svg",
+    "logo_white": "${CLAUDE_PLUGIN_ROOT}/skills/brand/brands/enxoo/assets/logo-white.svg",
+    "logo_dark_png": "${CLAUDE_PLUGIN_ROOT}/skills/brand/brands/enxoo/assets/logo-dark.png",
+    "logo_white_png": "${CLAUDE_PLUGIN_ROOT}/skills/brand/brands/enxoo/assets/logo-white.png",
+    "logo_wordmark_png": "${CLAUDE_PLUGIN_ROOT}/skills/brand/brands/enxoo/assets/logo-dark-wordmark.png",
+    "logo_colour": "${CLAUDE_PLUGIN_ROOT}/skills/brand/brands/enxoo/assets/logo-colour.svg",
+    "logo_colour_png": "${CLAUDE_PLUGIN_ROOT}/skills/brand/brands/enxoo/assets/logo-colour-wordmark.png",
+    "note": "Add the Enxoo logo files under skills/brand/brands/enxoo/assets/ with these file names, or change the paths."
+  },
+  "formats": {
+    "pptx": {
+      "background": "TODO",
+      "title_slide_bg": "TODO",
+      "section_slide_bg": "TODO",
+      "footer_text": "TODO",
+      "slide_width_inches": 13.333,
+      "slide_height_inches": 7.5
+    },
+    "docx": {
+      "mode": "scratch",
+      "page_width_cm": 21.0,
+      "page_height_cm": 29.7,
+      "margin_top_cm": 2.54,
+      "margin_bottom_cm": 2.54,
+      "margin_left_cm": 2.2,
+      "margin_right_cm": 2.2,
+      "heading1_pt": 20,
+      "heading2_pt": 16,
+      "heading3_pt": 13,
+      "footer_text": "TODO",
+      "note": "No Word template ships with this brand — documents are built in scratch mode from these values plus the logo in the header. To use your own company letterhead instead, add a \"template\" key with the path to your .docx and the docx-generator will open it as the base."
+    },
+    "html": {
+      "font_stack": "TODO",
+      "heading_font_stack": "TODO"
+    },
+    "excalidraw": {
+      "stroke_color": "TODO",
+      "background_color": "TODO",
+      "text_color": "TODO",
+      "font_family": 2,
+      "roughness": 0,
+      "stroke_width": 2
+    }
+  }
+}

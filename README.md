@@ -1,3 +1,7 @@
+> **Enxoo fork.** This is a fork of [hangljoe/AI-PreSales-Skills](https://github.com/hangljoe/AI-PreSales-Skills).
+> To install and configure this fork, follow [`INSTALL.md`](INSTALL.md), not the install section below.
+> Fork-specific templates and settings live in [`enxoo/`](enxoo/README.md).
+
 # AI PreSales Skills
 ### by The PreSales Handbook
 

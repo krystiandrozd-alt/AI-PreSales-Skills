@@ -1,0 +1,53 @@
+# Enxoo layer
+
+Everything that is specific to this fork lives in this folder, so the rest of the repository
+stays identical to the original (`hangljoe/AI-PreSales-Skills`) and updates from it merge cleanly.
+
+The skills and commands themselves stay vendor-neutral. Enxoo context reaches them through the
+templates below, not through edits to the skills.
+
+## Structure
+
+```
+enxoo/
+├── README.md                          ← this file
+├── setup_local.py                     ← checks tools, stores the deals library, creates a deal folder
+├── templates/
+│   ├── about-us.md                    ← "About us" block: what Enxoo sells (fill once)
+│   ├── project-instructions.md        ← instructions for one deal project
+│   ├── deal-folder/
+│   │   └── README.md                  ← index placed in every new deal folder
+│   └── brand/
+│       ├── README.md                  ← how to activate the Enxoo brand
+│       └── brand.template.json        ← brand file with every value still to fill
+└── config/
+    ├── discovery-transformer.example.json   ← where the deals library lives
+    ├── claude-code-settings.example.json    ← install for one person or one project
+    └── managed-settings.example.json        ← install for the whole team (admin)
+```
+
+Related files outside this folder:
+
+| File | Purpose |
+|------|---------|
+| `INSTALL.md` | Installation and configuration steps for this fork. |
+| `enxoo/setup_local.py` | Checks the local tools, writes the deals-library setting, creates a deal folder. |
+| `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json` | Point at this fork. Marketplace name: `enxoo-presales`. |
+
+## What is filled and what is not
+
+| Item | State |
+|------|-------|
+| Repository structure, install steps, configuration examples | Done |
+| Deal folder layout and setup script | Done |
+| `about-us.md` | Company line filled. Products, differentiators and competitors are marked `TODO`. |
+| Enxoo brand | Template only. Colours, fonts and logos are marked `TODO` and the brand is not active. |
+
+Nothing marked `TODO` was guessed. Fill it from an approved Enxoo source.
+
+## Rules for this layer
+
+- Never commit customer data, deal notes or security answers. Deal folders live outside the repository.
+- Keep Enxoo-specific text in `enxoo/` (and, once approved, `skills/brand/brands/enxoo/`).
+- After any change run `python3 scripts/desc_budget.py` and `python3 enxoo/setup_local.py --self-test`.
+- Raise `version` in `.claude-plugin/plugin.json` with every release; updates only apply when it increases.

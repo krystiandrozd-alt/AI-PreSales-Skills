@@ -8,6 +8,21 @@ This file provides guidance to Claude Code when working in this repository.
 
 ---
 
+## Fork layer (Enxoo)
+
+This repository is a fork of `hangljoe/AI-PreSales-Skills`. The owner of the fork added an
+Enxoo layer on purpose. These points override the rules further down where they differ:
+
+- Marketplace name is `enxoo-presales` (not `presales-handbook`). Install commands are in `INSTALL.md`.
+- Company-specific material is allowed **only** in `enxoo/` and, once approved, in
+  `skills/brand/brands/enxoo/`. Skills, commands and `references/` stay vendor-neutral.
+- `enxoo/setup_local.py` is a second permitted script: stdlib-only, ships a `--self-test`,
+  and never writes inside the repository.
+- Never fill a `TODO` in `enxoo/` with a guess; values come from an approved Enxoo source.
+- Keep changes outside `enxoo/` small, so updates from the original merge cleanly.
+
+---
+
 ## Project Overview
 
 This is **AI PreSales Skills by The PreSales Handbook**. It ships as a single Claude plugin with the id **`presales`** (display name: *AI PreSales Skills*), so commands are `/presales:<phase>:<name>`. It is vendor-neutral: skills ask the user for their product, capabilities and competitors instead of assuming any vendor's portfolio. The methodology follows *The PreSales Handbook* by Dr. Johannes Hangl (condensed in `references/PreSales_Handbook_Reference.md`; chapter citations follow the book's current print edition; the full book is at www.presales-handbook.com).
