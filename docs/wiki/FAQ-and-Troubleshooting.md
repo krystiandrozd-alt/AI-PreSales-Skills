@@ -5,7 +5,7 @@
 | Problem | Fix |
 |---------|-----|
 | `/presales:...` commands don't appear | Restart Claude Code after installing, then check `/plugin` → **Installed** to confirm *presales* is listed and enabled. |
-| "Marketplace not found" | Check the spelling: `hangljoe/AI-PreSales-Skills`. On a company network, GitHub may be blocked — ask IT or use a personal network. |
+| "Marketplace not found" | Check the spelling: `krystiandrozd-alt/AI-PreSales-Skills`. On a company network, GitHub may be blocked — ask IT or use a personal network. |
 | A skill doesn't switch on | Use one of the trigger phrases from [[Skills-Reference]], or run the matching `/presales:` command directly. See "Why doesn't a skill trigger?" below if it worked before and stopped. |
 | Word or PowerPoint files aren't created | Install [uv](https://docs.astral.sh/uv/getting-started/installation/) and try again. |
 | Output is too generic | Give Claude your product context. Fill in the *About us* block from `DEAL_TEMPLATE.md` (see [[Deal-Folder]]) and paste it in. |

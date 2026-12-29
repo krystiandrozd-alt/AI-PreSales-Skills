@@ -63,7 +63,7 @@ Then type `claude` and press Enter. The first time, it asks you to log in with y
 Inside Claude Code, type these two lines one at a time and press Enter after each:
 
 ```
-/plugin marketplace add hangljoe/AI-PreSales-Skills
+/plugin marketplace add krystiandrozd-alt/AI-PreSales-Skills
 /plugin install presales@presales-handbook
 ```
 
@@ -71,7 +71,7 @@ The first line tells Claude where to find the skills. The second line installs t
 Code when it asks you to.
 
 **Using the Desktop app?** Click the **+** button next to the message box, then **Plugins**, then
-**Add plugin**. Add the marketplace `hangljoe/AI-PreSales-Skills` and install **AI PreSales Skills**.
+**Add plugin**. Add the marketplace `krystiandrozd-alt/AI-PreSales-Skills` and install **AI PreSales Skills**.
 
 ### Step 3: Check that it works
 
@@ -104,7 +104,7 @@ Go to **claude.ai → Organization settings → Claude Code → Managed settings
 {
   "extraKnownMarketplaces": {
     "presales-handbook": {
-      "source": { "source": "github", "repo": "hangljoe/AI-PreSales-Skills" },
+      "source": { "source": "github", "repo": "krystiandrozd-alt/AI-PreSales-Skills" },
       "autoUpdate": true
     }
   },
@@ -426,7 +426,7 @@ To test locally, run `/plugin marketplace add /path/to/your/copy` and install fr
 | Problem | Fix |
 |---------|-----|
 | `/presales:...` commands don't appear | Restart Claude Code after installing. Then check `/plugin` → **Installed** to see if *presales* is listed and enabled. |
-| "Marketplace not found" | Check the spelling: `hangljoe/AI-PreSales-Skills`. On a company network, GitHub may be blocked. Ask IT or use a personal network. |
+| "Marketplace not found" | Check the spelling: `krystiandrozd-alt/AI-PreSales-Skills`. On a company network, GitHub may be blocked. Ask IT or use a personal network. |
 | A skill doesn't switch on | Use the phrase from the tables above, or run the matching `/presales:` command directly. |
 | Word or PowerPoint files aren't created | Install [uv](https://docs.astral.sh/uv/getting-started/installation/) and try again. |
 | Output is too generic | Give Claude your product context. Fill in the *About us* block from `DEAL_TEMPLATE.md` and paste it in. |

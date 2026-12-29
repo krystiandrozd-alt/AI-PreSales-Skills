@@ -21,7 +21,7 @@ Then run `claude` and log in when it asks. Prefer clicking to typing? Install th
 With Claude Code running, add the plugin:
 
 ```
-/plugin marketplace add hangljoe/AI-PreSales-Skills
+/plugin marketplace add krystiandrozd-alt/AI-PreSales-Skills
 /plugin install presales@presales-handbook
 ```
 

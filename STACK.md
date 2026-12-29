@@ -13,7 +13,7 @@ DESCRIPTION=Vendor-neutral Claude skills and slash commands for PreSales profess
              shipped as the "presales" Claude plugin. Follows The PreSales Handbook
              (condensed in references/PreSales_Handbook_Reference.md; chapter numbers follow the current print edition): discovery → qualification → demo → value
              → RFX → closing → handover.
-INSTALL=/plugin marketplace add hangljoe/AI-PreSales-Skills
+INSTALL=/plugin marketplace add krystiandrozd-alt/AI-PreSales-Skills
         /plugin install presales@presales-handbook
 ```
 
