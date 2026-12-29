@@ -12,6 +12,8 @@ templates below, not through edits to the skills.
 enxoo/
 ├── README.md                          ← this file
 ├── setup_local.py                     ← checks tools, stores the deals library, creates a deal folder
+├── prompts/
+│   └── status-checks.md               ← read-only prompts to check install, setup, fork, brand, deal
 ├── templates/
 │   ├── about-us.md                    ← "About us" block: what Enxoo sells (fill once)
 │   ├── project-instructions.md        ← instructions for one deal project

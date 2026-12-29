@@ -137,6 +137,11 @@ On Claude Team or Enterprise an admin can switch the plugin on for everyone:
 
 A private fork needs each user to have GitHub access to it.
 
+## Check the status
+
+Read-only prompts to paste into Claude Code: `enxoo/prompts/status-checks.md`.
+Prompt 6 gives one report covering installation, local setup, fork and brand.
+
 ## Update and remove
 
 ```
