@@ -446,6 +446,6 @@ cite the book's chapters. Read the full book at [www.presales-handbook.com](http
 or browse the [book repository on GitHub](https://github.com/hangljoe/presales-handbook.com).
 
 Changes are listed in [`CHANGELOG.md`](CHANGELOG.md).
-The user manual lives in the [project wiki](https://github.com/hangljoe/AI-PreSales-Skills/wiki); its source is `docs/wiki/`.
+The user manual lives in [`docs/wiki/`](docs/wiki/Home.md). This repo is based on the original [AI PreSales Skills](https://github.com/hangljoe/AI-PreSales-Skills) by Dr. Johannes Hangl.
 
 **Licence.** The skills, commands and scripts are MIT-licensed, so fork them and make them yours. The PreSales Handbook reference and the author's other material in `references/` stay © Dr. Johannes Hangl. See [`LICENSE`](LICENSE) for details.
